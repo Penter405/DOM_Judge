@@ -1,10 +1,10 @@
 from collections import defaultdict
 nodes,ways=list(map(int,input().split()))
 d=list(map(int,input().split()))
-way=defaultdict(list)
+way=[]
 for _ in range(ways):
     a,b=sorted(list(map(int,input().split())))
-    way[a-1].append([b-1,_])
+    way.append((a,b))
 result=[-1]*ways
 for a in list(dict(way).keys()):
     now=d[a]
